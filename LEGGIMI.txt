@@ -1,0 +1,31 @@
+CRYPTOR — copia completa del sito
+=================================
+
+COSA C'E' DENTRO
+- 50 pagine: home, pricing, features, services (+5 schede servizio), blog (+6 articoli),
+  integrazioni (+12 schede), careers (+6 annunci), faq, contact, about, token,
+  testimonials, roadmap, changelog, instructions, licenses, style-guide,
+  privacy-policy, terms-and-conditions, home-2 e la pagina 404.
+- Tutto il contorno compreso: immagini, icone, font, CSS e i moduli JavaScript
+  originali di Framer. Colori, spaziature, breakpoint e animazioni (compresa
+  quella d'ingresso) sono quelli veri del sito, non una ricostruzione a occhio.
+
+COME VEDERLO
+Il doppio clic su index.html non basta: il sito usa moduli JavaScript, che i browser
+bloccano se il file viene aperto dal disco. Serve un piccolo server locale.
+Il modo piu' semplice:
+  1) apri il terminale dentro questa cartella
+  2) scrivi:  python3 -m http.server 8000
+  3) vai su http://localhost:8000
+
+COME METTERLO ONLINE (gratis)
+- Netlify Drop: app.netlify.com/drop, trascini la cartella intera e hai un indirizzo.
+- Cloudflare Pages: "Upload assets" e carichi la cartella.
+- GitHub Pages: carichi i file in un repository e attivi Pages.
+La home e' index.html; tutte le altre pagine sono i file .html nella cartella.
+
+COSA NON FUNZIONA FUORI DA FRAMER
+- I moduli di contatto erano collegati al servizio form di Framer: qui sono solo grafici.
+- Le statistiche di Framer e il badge "Made in Framer" dipendono dai server di Framer.
+- I contenuti del CMS (articoli, servizi, annunci) sono gia' dentro le pagine: si vedono
+  tutti, ma per modificarli si lavora sull'HTML.
